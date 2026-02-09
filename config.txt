@@ -1,0 +1,12 @@
+
+ # Caso de problema ao criar
+git config --global --unset user.name
+git config --global --unset user.email
+
+## Configuracao Default ##
+git config --global user.name "victormdsm"
+git config --global user.email "email@email.com"
+
+git config --global --list
+user.name=victormdsm
+user.email=email@email.com# aula-fw-git
