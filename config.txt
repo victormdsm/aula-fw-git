@@ -1,5 +1,4 @@
-
- # Caso de problema ao criar
+# Caso de problema ao criar
 git config --global --unset user.name
 git config --global --unset user.email
 
@@ -10,3 +9,8 @@ git config --global user.email "email@email.com"
 git config --global --list
 user.name=victormdsm
 user.email=email@email.com# aula-fw-git
+
+// sequencia para envio
+git add . 
+git commit -m "mensagemdocommit"
+git push
